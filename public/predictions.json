@@ -9922,7 +9922,69 @@
       "capitalChangePct": 10.28,
       "netReturnPct": 11.84,
       "profitable": true
+    },
+    {
+      "ts": "2026-11-27T18:55:26.346Z",
+      "tk": "AMDW",
+      "exDivDate": "2026-11-30",
+      "predicted": 2.845983,
+      "predictedAnnual": 147.99,
+      "predictedYield": 251.94,
+      "hv20": 134.56,
+      "vix": 23.81,
+      "etfPrice": 58.74,
+      "basePrice": 424.54,
+      "entryPct": 63,
+      "entryScore": 26,
+      "entryTotal": 41,
+      "entryGrade": "C+",
+      "criticalFails": 0,
+      "failedLabels": [
+        "AMD 변동",
+        "AMDW 변동",
+        "AMD MA20",
+        "AMD 5일",
+        "AMDW 5일"
+      ],
+      "actual": null,
+      "actualPaidDate": null,
+      "accuracy": null,
+      "errorPct": null,
+      "priceAfterExDiv": null,
+      "capitalChangePct": null,
+      "netReturnPct": null,
+      "profitable": null
+    },
+    {
+      "ts": "2026-11-27T18:55:26.346Z",
+      "tk": "PLTW",
+      "exDivDate": "2026-11-30",
+      "predicted": 0.526602,
+      "predictedAnnual": 27.38,
+      "predictedYield": 136.64,
+      "hv20": 72.98,
+      "vix": 23.81,
+      "etfPrice": 20.04,
+      "basePrice": 172.17,
+      "entryPct": 80,
+      "entryScore": 33,
+      "entryTotal": 41,
+      "entryGrade": "B+",
+      "criticalFails": 0,
+      "failedLabels": [
+        "PLTR 변동",
+        "PLTW 변동",
+        "PLTW 거래량"
+      ],
+      "actual": null,
+      "actualPaidDate": null,
+      "accuracy": null,
+      "errorPct": null,
+      "priceAfterExDiv": null,
+      "capitalChangePct": null,
+      "netReturnPct": null,
+      "profitable": null
     }
   ],
-  "updatedAt": "2026-11-24T05:59:00.767Z"
+  "updatedAt": "2026-11-27T18:55:26.346Z"
 }
