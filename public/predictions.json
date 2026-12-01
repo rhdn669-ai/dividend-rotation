@@ -9946,14 +9946,14 @@
         "AMD 5일",
         "AMDW 5일"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.308,
+      "actualPaidDate": "2026-11-30",
+      "accuracy": 10.82,
+      "errorPct": -89.18,
+      "priceAfterExDiv": 59.14,
+      "capitalChangePct": 0.68,
+      "netReturnPct": 1.21,
+      "profitable": true
     },
     {
       "ts": "2026-11-27T18:55:26.346Z",
@@ -9976,15 +9976,15 @@
         "PLTW 변동",
         "PLTW 거래량"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.086,
+      "actualPaidDate": "2026-11-30",
+      "accuracy": 16.33,
+      "errorPct": -83.67,
+      "priceAfterExDiv": 19.45,
+      "capitalChangePct": -2.94,
+      "netReturnPct": -2.51,
+      "profitable": false
     }
   ],
-  "updatedAt": "2026-11-27T18:55:26.346Z"
+  "updatedAt": "2026-12-01T10:50:39.994Z"
 }
