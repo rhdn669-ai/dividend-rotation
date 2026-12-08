@@ -10006,10 +10006,10 @@
         "AMDW 변동",
         "AMD MA20"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
+      "actual": 0.847,
+      "actualPaidDate": "2026-12-07",
+      "accuracy": 31.89,
+      "errorPct": -68.11,
       "priceAfterExDiv": null,
       "capitalChangePct": null,
       "netReturnPct": null,
@@ -10034,15 +10034,15 @@
       "failedLabels": [
         "PLTW 거래량"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
+      "actual": 0.307,
+      "actualPaidDate": "2026-12-07",
+      "accuracy": 64.68,
+      "errorPct": -35.32,
       "priceAfterExDiv": null,
       "capitalChangePct": null,
       "netReturnPct": null,
       "profitable": null
     }
   ],
-  "updatedAt": "2026-12-04T16:57:25.990Z"
+  "updatedAt": "2026-12-08T04:23:35.977Z"
 }
