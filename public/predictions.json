@@ -10010,10 +10010,10 @@
       "actualPaidDate": "2026-12-07",
       "accuracy": 31.89,
       "errorPct": -68.11,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "priceAfterExDiv": 56.38,
+      "capitalChangePct": -10.89,
+      "netReturnPct": -9.55,
+      "profitable": false
     },
     {
       "ts": "2026-12-04T16:57:25.990Z",
@@ -10038,11 +10038,11 @@
       "actualPaidDate": "2026-12-07",
       "accuracy": 64.68,
       "errorPct": -35.32,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "priceAfterExDiv": 21.19,
+      "capitalChangePct": 1.31,
+      "netReturnPct": 2.77,
+      "profitable": true
     }
   ],
-  "updatedAt": "2026-12-08T04:23:35.977Z"
+  "updatedAt": "2026-12-08T16:39:32.622Z"
 }
