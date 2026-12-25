@@ -10434,7 +10434,66 @@
       "capitalChangePct": 0.96,
       "netReturnPct": 2.05,
       "profitable": true
+    },
+    {
+      "ts": "2026-12-25T17:42:16.034Z",
+      "tk": "AMDW",
+      "exDivDate": "2026-12-28",
+      "predicted": 1.965006,
+      "predictedAnnual": 102.18,
+      "predictedYield": 157.32,
+      "hv20": 84.03,
+      "vix": 14.82,
+      "etfPrice": 64.95,
+      "basePrice": 481.1,
+      "entryPct": 76,
+      "entryScore": 31,
+      "entryTotal": 41,
+      "entryGrade": "C",
+      "criticalFails": 1,
+      "failedLabels": [
+        "VIX 15~30",
+        "AMD 5일",
+        "AMDW 5일"
+      ],
+      "actual": null,
+      "actualPaidDate": null,
+      "accuracy": null,
+      "errorPct": null,
+      "priceAfterExDiv": null,
+      "capitalChangePct": null,
+      "netReturnPct": null,
+      "profitable": null
+    },
+    {
+      "ts": "2026-12-25T17:42:16.034Z",
+      "tk": "PLTW",
+      "exDivDate": "2026-12-28",
+      "predicted": 0.406559,
+      "predictedAnnual": 21.14,
+      "predictedYield": 87.87,
+      "hv20": 46.93,
+      "vix": 14.82,
+      "etfPrice": 24.06,
+      "basePrice": 208.16,
+      "entryPct": 80,
+      "entryScore": 33,
+      "entryTotal": 41,
+      "entryGrade": "C",
+      "criticalFails": 1,
+      "failedLabels": [
+        "VIX 15~30",
+        "PLTR RSI"
+      ],
+      "actual": null,
+      "actualPaidDate": null,
+      "accuracy": null,
+      "errorPct": null,
+      "priceAfterExDiv": null,
+      "capitalChangePct": null,
+      "netReturnPct": null,
+      "profitable": null
     }
   ],
-  "updatedAt": "2026-12-25T10:25:03.344Z"
+  "updatedAt": "2026-12-25T17:42:16.034Z"
 }
