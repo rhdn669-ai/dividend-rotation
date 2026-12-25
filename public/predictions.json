@@ -10221,14 +10221,14 @@
         "NVDA 5일",
         "NVDY 5일"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.098,
+      "actualPaidDate": "2026-12-24",
+      "accuracy": 32.66,
+      "errorPct": -67.34,
+      "priceAfterExDiv": 7.3,
+      "capitalChangePct": 8.23,
+      "netReturnPct": 9.68,
+      "profitable": true
     },
     {
       "ts": "2026-12-16T18:55:04.471Z",
@@ -10250,14 +10250,14 @@
         "AMD 변동",
         "AMDY 변동"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.578,
+      "actualPaidDate": "2026-12-24",
+      "accuracy": 46.43,
+      "errorPct": -53.57,
+      "priceAfterExDiv": 35.01,
+      "capitalChangePct": 3.11,
+      "netReturnPct": 4.81,
+      "profitable": true
     },
     {
       "ts": "2026-12-16T18:55:04.472Z",
@@ -10279,14 +10279,14 @@
         "TSM 변동",
         "TSM MA20"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.12,
+      "actualPaidDate": "2026-12-24",
+      "accuracy": 41.08,
+      "errorPct": -58.92,
+      "priceAfterExDiv": 11.055,
+      "capitalChangePct": 2.36,
+      "netReturnPct": 3.47,
+      "profitable": true
     },
     {
       "ts": "2026-12-18T18:05:07.239Z",
@@ -10365,10 +10365,10 @@
         "NVDY 거래량",
         "NVDA MA20"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
+      "actual": 0.098,
+      "actualPaidDate": "2026-12-24",
+      "accuracy": 54.93,
+      "errorPct": -45.07,
       "priceAfterExDiv": null,
       "capitalChangePct": null,
       "netReturnPct": null,
@@ -10395,10 +10395,10 @@
         "AMDY 변동",
         "AMDY 거래량"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
+      "actual": 0.578,
+      "actualPaidDate": "2026-12-24",
+      "accuracy": 50.03,
+      "errorPct": -49.97,
       "priceAfterExDiv": null,
       "capitalChangePct": null,
       "netReturnPct": null,
@@ -10426,15 +10426,15 @@
         "TSMY 거래량",
         "TSM MA20"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
+      "actual": 0.12,
+      "actualPaidDate": "2026-12-24",
+      "accuracy": 55.85,
+      "errorPct": -44.15,
       "priceAfterExDiv": null,
       "capitalChangePct": null,
       "netReturnPct": null,
       "profitable": null
     }
   ],
-  "updatedAt": "2026-12-23T14:53:20.635Z"
+  "updatedAt": "2026-12-25T02:31:33.065Z"
 }
