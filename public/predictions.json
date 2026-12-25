@@ -10369,10 +10369,10 @@
       "actualPaidDate": "2026-12-24",
       "accuracy": 54.93,
       "errorPct": -45.07,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "priceAfterExDiv": 7.3,
+      "capitalChangePct": 1.11,
+      "netReturnPct": 2.46,
+      "profitable": true
     },
     {
       "ts": "2026-12-23T14:53:20.635Z",
@@ -10399,10 +10399,10 @@
       "actualPaidDate": "2026-12-24",
       "accuracy": 50.03,
       "errorPct": -49.97,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "priceAfterExDiv": 35.01,
+      "capitalChangePct": -0.72,
+      "netReturnPct": 0.92,
+      "profitable": true
     },
     {
       "ts": "2026-12-23T14:53:20.635Z",
@@ -10430,11 +10430,11 @@
       "actualPaidDate": "2026-12-24",
       "accuracy": 55.85,
       "errorPct": -44.15,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "priceAfterExDiv": 11.055,
+      "capitalChangePct": 0.96,
+      "netReturnPct": 2.05,
+      "profitable": true
     }
   ],
-  "updatedAt": "2026-12-25T02:31:33.065Z"
+  "updatedAt": "2026-12-25T10:25:03.344Z"
 }
