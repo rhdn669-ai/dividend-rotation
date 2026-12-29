@@ -10456,14 +10456,14 @@
         "AMD 5일",
         "AMDW 5일"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 1.176,
+      "actualPaidDate": "2026-12-28",
+      "accuracy": 59.85,
+      "errorPct": -40.15,
+      "priceAfterExDiv": 64.15,
+      "capitalChangePct": -1.23,
+      "netReturnPct": 0.58,
+      "profitable": true
     },
     {
       "ts": "2026-12-25T17:42:16.034Z",
@@ -10485,15 +10485,15 @@
         "VIX 15~30",
         "PLTR RSI"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.329,
+      "actualPaidDate": "2026-12-28",
+      "accuracy": 80.92,
+      "errorPct": -19.08,
+      "priceAfterExDiv": 23.45,
+      "capitalChangePct": -2.54,
+      "netReturnPct": -1.17,
+      "profitable": false
     }
   ],
-  "updatedAt": "2026-12-25T17:42:16.034Z"
+  "updatedAt": "2026-12-29T09:29:20.299Z"
 }
