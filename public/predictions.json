@@ -10578,7 +10578,64 @@
       "capitalChangePct": -2,
       "netReturnPct": -1.32,
       "profitable": false
+    },
+    {
+      "ts": "2027-01-01T16:42:09.809Z",
+      "tk": "AMDW",
+      "exDivDate": "2027-01-04",
+      "predicted": 1.74509,
+      "predictedAnnual": 90.74,
+      "predictedYield": 147.53,
+      "hv20": 78.79,
+      "vix": 17.69,
+      "etfPrice": 61.51,
+      "basePrice": 466.37,
+      "entryPct": 88,
+      "entryScore": 36,
+      "entryTotal": 41,
+      "entryGrade": "A",
+      "criticalFails": 0,
+      "failedLabels": [
+        "AMD 5일",
+        "AMDW 5일"
+      ],
+      "actual": null,
+      "actualPaidDate": null,
+      "accuracy": null,
+      "errorPct": null,
+      "priceAfterExDiv": null,
+      "capitalChangePct": null,
+      "netReturnPct": null,
+      "profitable": null
+    },
+    {
+      "ts": "2027-01-01T16:42:09.809Z",
+      "tk": "PLTW",
+      "exDivDate": "2027-01-04",
+      "predicted": 0.333619,
+      "predictedAnnual": 17.35,
+      "predictedYield": 72.31,
+      "hv20": 38.62,
+      "vix": 17.69,
+      "etfPrice": 23.99,
+      "basePrice": 210.54,
+      "entryPct": 93,
+      "entryScore": 38,
+      "entryTotal": 41,
+      "entryGrade": "A+",
+      "criticalFails": 0,
+      "failedLabels": [
+        "PLTR RSI"
+      ],
+      "actual": null,
+      "actualPaidDate": null,
+      "accuracy": null,
+      "errorPct": null,
+      "priceAfterExDiv": null,
+      "capitalChangePct": null,
+      "netReturnPct": null,
+      "profitable": null
     }
   ],
-  "updatedAt": "2027-01-01T08:12:37.131Z"
+  "updatedAt": "2027-01-01T16:42:09.809Z"
 }
