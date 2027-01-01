@@ -10511,14 +10511,14 @@
       "entryGrade": "S",
       "criticalFails": 0,
       "failedLabels": [],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.071,
+      "actualPaidDate": "2026-12-31",
+      "accuracy": 40.39,
+      "errorPct": -59.61,
+      "priceAfterExDiv": 6.99,
+      "capitalChangePct": -3.45,
+      "netReturnPct": -2.47,
+      "profitable": false
     },
     {
       "ts": "2026-12-30T14:26:19.735Z",
@@ -10541,14 +10541,14 @@
         "AMD 5일",
         "AMDY 5일"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.492,
+      "actualPaidDate": "2026-12-31",
+      "accuracy": 46.96,
+      "errorPct": -53.04,
+      "priceAfterExDiv": 33.87,
+      "capitalChangePct": -3.01,
+      "netReturnPct": -1.6,
+      "profitable": false
     },
     {
       "ts": "2026-12-30T14:26:19.735Z",
@@ -10570,15 +10570,15 @@
         "TSM MA20",
         "TSM 5일"
       ],
-      "actual": null,
-      "actualPaidDate": null,
-      "accuracy": null,
-      "errorPct": null,
-      "priceAfterExDiv": null,
-      "capitalChangePct": null,
-      "netReturnPct": null,
-      "profitable": null
+      "actual": 0.075,
+      "actualPaidDate": "2026-12-31",
+      "accuracy": 38.57,
+      "errorPct": -61.43,
+      "priceAfterExDiv": 10.76,
+      "capitalChangePct": -2,
+      "netReturnPct": -1.32,
+      "profitable": false
     }
   ],
-  "updatedAt": "2026-12-30T14:26:19.736Z"
+  "updatedAt": "2027-01-01T08:12:37.131Z"
 }
